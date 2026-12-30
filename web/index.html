@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Notice Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>University Notice Board</h1>
+    <p>Stay updated with the latest notices</p>
+</header>
+<main>
+    <section class="form-section">
+        <h2>Add a Notice</h2>
+        <form id="noticeForm">
+            <input type="text" id="title" placeholder="Notice title" required>
+            <textarea id="content" placeholder="Notice details" required></textarea>
+            <button type="submit">Publish Notice</button>
+        </form>
+        <p id="message"></p>
+    </section>
+    <section class="notices-section">
+        <h2>Latest Notices</h2>
+        <div id="noticelist">Loading notices...</div>
+    </section>
+    <section class="form-section">
+        <h2>Upload a File</h2>
+        <form id="uploadForm">
+            <input type="file" id="fileInput" required>
+            <button type="submit">Upload File</button>
+        </form>
+        <p id="uploadMessage"></p>
+        <h3>Uploaded Files</h3>
+        <div id="fileList">Loading files...</div>
+    </section>
+</main>
+<footer>
+    <p>Developed by Md. Abu Abdulla Samrat | Student ID: 2022200000054</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

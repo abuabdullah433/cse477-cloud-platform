@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: minio-client
+  namespace: cse477-2022200000054
+spec:
+  restartPolicy: Never
+  containers:
+    - name: mc
+      image: pgsty/mc
+      command: ["sleep", "3600"]
+      envFrom:
+        - secretRef:
+            name: minio-secret

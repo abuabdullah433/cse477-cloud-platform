@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.backup
+
+# Environment and credentials
+.env
+.env.*
+*.kubeconfig
+kubeconfig
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
